@@ -1,5 +1,6 @@
 # myapp
 这是学习项目我们学习电脑
+this is learning study project we are learning computer
 this is vue3+ts project 
 This template should help get you started developing with Vue 3 in Vite.
 
